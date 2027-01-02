@@ -67,6 +67,10 @@ open index.html   # macOS
 - Pratinjau halaman, thumbnail, dan objek URL dibersihkan otomatis saat halaman dihapus atau proses dibatalkan.
 - Antarmuka berbahasa Indonesia, responsif dari lebar 320 px hingga desktop, serta mendukung `prefers-reduced-motion` dan navigasi papan ketik.
 
+## Referensi desain
+
+Palet warna, tipografi, komponen, dan aturan gaya FitPDF didokumentasikan di [docs/design-system.md](docs/design-system.md).
+
 ## Deploy
 
 Situs ini dapat dipublikasikan sebagai aset statis Cloudflare Workers tanpa build step. Penjelasan lengkap kenapa deploy `npx wrangler deploy` berhasil ada di [docs/deploy-cloudflare.md](docs/deploy-cloudflare.md).
